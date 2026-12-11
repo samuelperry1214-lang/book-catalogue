@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# SQLite sidecar files. fpl.db itself is deliberately not ignored — committing
+# it is how you get the data into a machine that cannot reach the FPL API.
+*.db-wal
+*.db-shm
